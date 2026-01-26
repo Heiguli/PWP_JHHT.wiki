@@ -91,6 +91,8 @@ This section is important because it outlines the concepts that you will later i
 
 :pencil2: *Write your text here and draw the diagram*
 
+The API permits users to search for music and artists, stream music, create playlists, like songs, and support artists financially. The API has a log in functionality with two type of accounts; regular users and artists. The database contains a list of artists, albums, songs, playlists, and user information. Artists can manage their music and upload songs to the platform. There is an option for a user to pay an artist for their music. A user has a profile with basic information such as liked songs, created playlists, and a history of recently listened songs.
+
 ---
 
 ## API consumers
