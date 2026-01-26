@@ -93,6 +93,8 @@ This section is important because it outlines the concepts that you will later i
 
 The API permits users to search for music and artists, stream music, create playlists, like songs, and support artists financially. The API has a log in functionality with two type of accounts; regular users and artists. The database contains a list of artists, albums, songs, playlists, and user information. Artists can manage their music and upload songs to the platform. There is an option for a user to pay an artist for their music. A user has a profile with basic information such as liked songs, created playlists, and a history of recently listened songs.
 
+![diagram](https://github.com/Heiguli/PWP_JHHT/blob/main/Upload/DL1.%20API%20description/Beatify_API_Team_JHHT.png)
+
 ---
 
 ## API consumers
