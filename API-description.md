@@ -107,7 +107,7 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: *The clients of Beatify would be the users who would try to find more information about the music they are listening to and the artists they are interested in. Services that could be using our Web API would be, for example, a music streaming application for phones, or the Web API could be source for music reviewers, because Beautify could have review score implemented into it. *
 
 
 
