@@ -135,7 +135,9 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: *Write your text here*
+:pencil2: An API that resembles the functionality of the Beatify music API is Spotify's Web API. Spotify's API provides access to music-related resources such as artists, albums, tracks, users, and playlists. These resources closely match those defined in this project. The API allows clients to retrieve metadata about artists, albums, and tracks, as well as perform authenticated user actions such as creating playlists and adding or removing tracks. The official documentation is available at: https://developer.spotify.com/documentation/web-api
+
+Spotify Web API can be classified as a CRUD-oriented REST API. It exposes resources through well-defined endpoints and uses standard HTTP methods such as GET, POST, and DELETE. For example, a track can be retrieved using a GET request to the /tracks/{id} endpoint. The API does not include hypermedia controls in its responses, as clients are expected to know which endpoints to call in advance. Therefore, it does not qualify as a pure REST or hypermedia-driven API. An example of a third-party client that uses the Spotify Web API is stats.fm. stats.fm is a music statistics and analytics application that provides users with insights into their listening behavior, such as most played tracks, top artists, favorite genres, and listening trends over time. More details on Stats.fm can be found here: https://stats.fm/
 
 ---
 
