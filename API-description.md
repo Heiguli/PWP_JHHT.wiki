@@ -153,8 +153,8 @@ Spotify Web API can be classified as a CRUD-oriented REST API. It exposes resour
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||||Task 1 
-||||Task 1
-||||Task 1
-||||Task 1
+|Task 1||| 
+|Task 1|||
+|Task 1|||
+|Task 1|||
 |||| 
