@@ -6,6 +6,6 @@
 |Teemu Kettukangas|          |                   
 |Heikki Tolonen|          |                               
 |Evaluation mode |       |
-|API repo|               |
-|Client Repo|            |
-|Auxiliary service repo| |                
+|API repo "Beatify"|               |
+|Client Repo ""|            |
+|Auxiliary service repo ""| |                
