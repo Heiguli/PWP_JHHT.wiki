@@ -143,7 +143,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 ---
 
-:pencil2: *We used AI (chat GPT) for information and syntax, but we did not use it for writing.*
+:pencil2: *We used AI (chat GPT, Gemini) for information and syntax, but we did not use it for writing.*
 
 ---
 
