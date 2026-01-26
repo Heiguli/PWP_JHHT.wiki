@@ -60,7 +60,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+:pencil2: *The idea of the Music Web API Beatify is to find music, artists and tracks, save them to your own account and even manage your own playlists. Anyone can join in and browse what Beatify has to offer, but only registered users can save and manage their own favourites. This API in full picture would be a music streaming web service where you could listen and share music, and follow your favourite artists to be first ones to hear their newest work. You could think of it as a indie version of Spotify or YT music. The full API would allow millions of people to stream their absolute favourites.*
 
 ---
 
