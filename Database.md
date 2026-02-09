@@ -124,7 +124,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |users|Relationship||This playlist is saved by these users|secondary=playlists_users_table, back_populates="playlists"|Relationship between Playlist and User|
 |tracks|Relationship|cascade="all, delete"|These tracks are on this playlist|secondary=playlists_table, back_populates="playlists"|Relationship between Playlist and Track|
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+:pencil2: *Diagram of the relations:*
 
 ![](https://github.com/Heiguli/PWP_JHHT/blob/main/Upload/DL1.%20API%20description/diagramOfrelations.jpg)
 
@@ -175,8 +175,5 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 # Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Code|Heikki Tolonen|4 hours| 
+|Wiki|Heikki Tolonen|4 hours| 
