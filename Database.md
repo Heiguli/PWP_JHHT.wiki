@@ -78,7 +78,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ---
 
 :pencil2: *Artist table*
-
+The artist table represents the artist resource in Beatify, and the model represents the brief about a singer's album relations.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|primary_key=True|ID of the artist|Auto incremented to keep unique|Primary key| 
@@ -86,7 +86,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |albums|Relationship|cascade="all, delete"|List of albums by this artist|back_populates="artist"|Relationship with Album| 
 
 :pencil2: *Album table*
-
+The album model gives more details into a album belonging to a singer defined via the artist model. It also tells about the tracks belonging to an album.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|primary_key=True|ID of the album|Auto increments to keep unique|Primary key| 
@@ -96,7 +96,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |tracks|Relationship|cascade="all, delete"|Tracks of this album|back_populates="album"|Relationship between Track and Album|
 
 :pencil2: *Track table*
-
+Track table/model delves more into the songs and their details, and which artist these songs belong to, and their respective albums.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|primary_key=True|ID of the track|Auto incremented|Primary Key| 
@@ -107,7 +107,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |playlists|Relationship||This track is in these playlists|secondary=playlists_table, back_populates="tracks"|Relationship between Track and Playlist|
 
 :pencil2: *User table*
-
+The user model defines an end-user of Beatify and their playlists, defined by them. 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|primary_key=True|ID of the user|Incremented automatically|None| 
@@ -115,7 +115,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |playlists|Relationship|cascade="all, delete"|This user has these playlists saved|secondary=playlists_users_table, back_populates="users"|Relationship between User and Playlist|
 
 :pencil2: *Playlist table*
-
+The playlist model defines different songs added to playlists defined by end-users. This table relates different models together.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|primary_key=True|ID of the playlist|Automatically incremented|None| 
