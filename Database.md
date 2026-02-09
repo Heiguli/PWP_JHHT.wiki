@@ -92,7 +92,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |id|Integer|primary_key=True|ID of the album|Auto increments to keep unique|Primary key| 
 |name|String|nullable=False|Name of the album|Not unique|None| 
 |artist_id|Integer|nullable=False, ForeignKey(artist.id, ondelete="CASCADE")|ID of the artist of the album||Foreign key, relationship with Artist| 
-|albums|Reltionship|cascade="all, delete"|List of albums by this artist|back_populates="artist"|Relationship with Album|
+|artist|Reltionship|uselist=False|Artist of this album|back_populates="albums"|Relationship between Album and Artist|
+|tracks|Reltionship|cascade="all, delete"|Tracks of this album|back_populates="album"|Relationship between Track and Album|
 
 :pencil2: *Track table*
 
@@ -102,6 +103,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |name|String|nullable=False, unique=True|Name of the track||None|
 |length|Integer|nullable=False|The length of the track in seconds||None| 
 |album_id|Integer|nullable=False, ForeignKey(album.id)|Which album the track belongs to||Foreign key, relationship with Album|
+|album|Reltionship||Album of this track|back_populates="tracks"|Relationship between Track and Album|
+|playlists|Reltionship||This track is in these playlists|secondary=playlists_table, back_populates="tracks"|Relationship between Track and Playlist|
 
 :pencil2: *User table*
 
@@ -109,6 +112,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|primary_key=True|ID of the user|Incremented automatically|None| 
 |name|String|nullable=False, unique=True|Name of the user||None| 
+|playlists|Reltionship|cascade="all, delete"|These users have this playlist saved|secondary=playlists_users_table, back_populates="users"|Relationship between User and Playlist|
 
 :pencil2: *Playlist table*
 
@@ -117,7 +121,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |id|Integer|primary_key=True|ID of the playlist|Automatically incremented|None| 
 |name|String|nullable=False|Name of the playlist||None| 
 |description|String|nullable=True|Description of the playlist|Not needed|None| 
-
+|users|Reltionship||This playlist is saved by these users|secondary=playlists_users_table, back_populates="playlists"|Relationship between Playlist and User|
+|tracks|Reltionship|cascade="all, delete"|These tracks are on this playlist|secondary=playlists_table, back_populates="playlists"|Relationship between Playlist and Track|
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
