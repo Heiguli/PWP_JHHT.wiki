@@ -112,7 +112,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|primary_key=True|ID of the user|Incremented automatically|None| 
 |name|String|nullable=False, unique=True|Name of the user||None| 
-|playlists|Relationship|cascade="all, delete"|These users have this playlist saved|secondary=playlists_users_table, back_populates="users"|Relationship between User and Playlist|
+|playlists|Relationship|cascade="all, delete"|This user has these playlists saved|secondary=playlists_users_table, back_populates="users"|Relationship between User and Playlist|
 
 :pencil2: *Playlist table*
 
