@@ -169,7 +169,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ---
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
-
+AI (chatgpt) was used for information questions relation databases or wiki report outline.
 ---
 
 # Resources allocation 
