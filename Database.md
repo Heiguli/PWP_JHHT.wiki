@@ -82,8 +82,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|Integer|Integer|ID of the artist value|A primary key|| 
-|name|String|Not nullable|Name of the artist|Unique|| 
+|id|Integer|Only integer values|ID of the artist|A primary key|| 
+|name|String|Not nullable, Only string values|Name of the artist|Unique|| 
 ||||||| 
 
 :pencil2: *Album table*
@@ -91,9 +91,9 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|||||| 
-|name|||||| 
-|artist_id|||||| 
+|id|Integer|Only integer values|ID of the album|A primary key|| 
+|name|String|Not nullable, only string values|Name of the album|Not unique|| 
+|artist_id|Integer|Not nullable, only Integer values from artist.id table column|ID of the artist of the album||Foreign key, relationship with Artist| 
 
 :pencil2: *Track table*
 
