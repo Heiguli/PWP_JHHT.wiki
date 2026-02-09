@@ -177,4 +177,4 @@ AI (chatgpt) was used for information questions relation databases or wiki repor
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Code|Heikki Tolonen|4 hours| 
-|Wiki|Heikki Tolonen|4 hours| 
+|Wiki|Jalal Ghaffar|45 minutes| 
