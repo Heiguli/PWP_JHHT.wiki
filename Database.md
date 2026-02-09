@@ -77,7 +77,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-:pencil2: *Artist table*
+:pencil2: *Artist Table:*
 The artist table represents the artist resource in Beatify, and the model represents the brief about a singer's album relations.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -85,7 +85,7 @@ The artist table represents the artist resource in Beatify, and the model repres
 |name|String|nullable=False, unique=True|Name of the artist|Unique|None| 
 |albums|Relationship|cascade="all, delete"|List of albums by this artist|back_populates="artist"|Relationship with Album| 
 
-:pencil2: *Album table*
+:pencil2: *Album Table:*
 The album model gives more details into a album belonging to a singer defined via the artist model. It also tells about the tracks belonging to an album.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -95,7 +95,7 @@ The album model gives more details into a album belonging to a singer defined vi
 |artist|Relationship|uselist=False|Artist of this album|back_populates="albums"|Relationship between Album and Artist|
 |tracks|Relationship|cascade="all, delete"|Tracks of this album|back_populates="album"|Relationship between Track and Album|
 
-:pencil2: *Track table*
+:pencil2: *Track Table:*
 Track table/model delves more into the songs and their details, and which artist these songs belong to, and their respective albums.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -106,7 +106,7 @@ Track table/model delves more into the songs and their details, and which artist
 |album|Relationship||Album of this track|back_populates="tracks"|Relationship between Track and Album|
 |playlists|Relationship||This track is in these playlists|secondary=playlists_table, back_populates="tracks"|Relationship between Track and Playlist|
 
-:pencil2: *User table*
+:pencil2: *User Table:*
 The user model defines an end-user of Beatify and their playlists, defined by them. 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -114,7 +114,7 @@ The user model defines an end-user of Beatify and their playlists, defined by th
 |name|String|nullable=False, unique=True|Name of the user||None| 
 |playlists|Relationship|cascade="all, delete"|This user has these playlists saved|secondary=playlists_users_table, back_populates="users"|Relationship between User and Playlist|
 
-:pencil2: *Playlist table*
+:pencil2: *Playlist Table:*
 The playlist model defines different songs added to playlists defined by end-users. This table relates different models together.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
