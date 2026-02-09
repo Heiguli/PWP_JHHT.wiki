@@ -82,8 +82,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|Integer|Only integer values|ID of the artist|A primary key|| 
-|name|String|Not nullable, Only string values|Name of the artist|Unique|| 
+|id|Integer|primary_key=True|ID of the artist|Auto incremented to keep unique|Primary key| 
+|name|String|nullable=False, unique=True|Name of the artist|Unique|None| 
 ||||||| 
 
 :pencil2: *Album table*
@@ -91,36 +91,35 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|Integer|Only integer values|ID of the album|A primary key|| 
-|name|String|Not nullable, only string values|Name of the album|Not unique|| 
-|artist_id|Integer|Not nullable, only Integer values from artist.id table column|ID of the artist of the album||Foreign key, relationship with Artist| 
+|id|Integer|primary_key=True|ID of the album|Auto increments to keep unique|Primary key| 
+|name|String|nullable=False|Name of the album|Not unique|None| 
+|artist_id|Integer|nullable=False, ForeignKey(artist.id, ondelete="CASCADE")|ID of the artist of the album||Foreign key, relationship with Artist| 
 
 :pencil2: *Track table*
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|||||| 
-|name|||||| 
-|length|||||| 
-|album_id||||||
-|||||||
+|id|Integer|primary_key=True|ID of the track|Auto incremented|Primary Key| 
+|name|String|nullable=False, unique=True|Name of the track||None|
+|length|Integer|nullable=False|The length of the track in seconds||None| 
+|album_id|Integer|nullable=False, ForeignKey(album.id)|Which album the track belongs to||Foreign key, relationship with Album|
 
 :pencil2: *User table*
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|||||| 
-|Album|||||| 
+|id|Integer|primary_key=True|ID of the user|Incremented automatically|None| 
+|name|String|nullable=False, unique=True|Name of the user||None| 
 
 :pencil2: *Playlist table*
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|||||| 
-|name|||||| 
+|id|Integer|primary_key=True|ID of the playlist|Automatically incremented|None| 
+|name|String|nullable=True|Name of the playlist||None| 
 |description|||||| 
 
 
