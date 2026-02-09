@@ -81,7 +81,6 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|Integer|primary_key=True|ID of the artist|Auto incremented to keep unique|Primary key| 
 |name|String|nullable=False, unique=True|Name of the artist|Unique|None| 
 ||||||| 
@@ -90,7 +89,6 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|Integer|primary_key=True|ID of the album|Auto increments to keep unique|Primary key| 
 |name|String|nullable=False|Name of the album|Not unique|None| 
 |artist_id|Integer|nullable=False, ForeignKey(artist.id, ondelete="CASCADE")|ID of the artist of the album||Foreign key, relationship with Artist| 
@@ -99,7 +97,6 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|Integer|primary_key=True|ID of the track|Auto incremented|Primary Key| 
 |name|String|nullable=False, unique=True|Name of the track||None|
 |length|Integer|nullable=False|The length of the track in seconds||None| 
@@ -109,7 +106,6 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|Integer|primary_key=True|ID of the user|Incremented automatically|None| 
 |name|String|nullable=False, unique=True|Name of the user||None| 
 
@@ -117,10 +113,9 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|Integer|primary_key=True|ID of the playlist|Automatically incremented|None| 
-|name|String|nullable=True|Name of the playlist||None| 
-|description|||||| 
+|name|String|nullable=False|Name of the playlist||None| 
+|description|String|nullable=True|Description of the playlist|Not needed|None| 
 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
