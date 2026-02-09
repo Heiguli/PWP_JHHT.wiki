@@ -82,10 +82,11 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
-
+|Artist|||||| 
+|Album|||||| 
+|Track|||||| 
+|User||||||
+|Playlist||||||
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
 ---
