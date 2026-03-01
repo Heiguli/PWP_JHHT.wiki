@@ -54,10 +54,19 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 :pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
 
-|  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
-|:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+
+| Resource Name | Resource URL | Resource Description | Supported Methods | Implemented |
+|---|---|---|---|---|
+| Artists Collection | http://localhost:5000/Beatify/api/v1/artists | Collection of all artists | GET, POST, DELETE | Yes |
+| Artist Item | http://localhost:5000/Beatify/api/v1/artists/\<id\> | A single artist | GET, PUT, DELETE | Yes |
+| Albums Collection | http://localhost:5000/Beatify/api/v1/albums | Collection of all albums | GET, POST | Yes |
+| Album Item | http://localhost:5000/Beatify/api/v1/albums/\<id\> | A single album | GET, PUT, DELETE | Yes |
+| Tracks Collection | http://localhost:5000/Beatify/api/v1/tracks | Collection of all tracks | GET, POST, DELETE | Yes |
+| Track Item | http://localhost:5000/Beatify/api/v1/tracks/\<id\> | A single track | GET, PUT, DELETE | Yes |
+| Users Collection | http://localhost:5000/Beatify/api/v1/users | Collection of all users | GET, POST, DELETE | Yes |
+| User Item | http://localhost:5000/Beatify/api/v1/users/\<id\> | A single user with playlists | GET, PUT, DELETE | Yes |
+| Playlists Collection | http://localhost:5000/Beatify/api/v1/playlists | Collection of all playlists | GET, POST, DELETE | Yes |
+| Playlist Item | http://localhost:5000/Beatify/api/v1/playlists/\<id\> | A single playlist with tracks and users | GET, PUT, DELETE | Yes |
 
 ---
 
