@@ -166,10 +166,12 @@ Explain briefly how your API meets REST principles. Focus specially in presentin
 
 ---
 ✏️ **Addressability**: Resources in the Beatify API have unique URLs that point to their specific addresses. We explicitly use URL converters (e.g., `<int:id>`) in our routing to handle accessing both collections and individual objects securely and accurately. For example:
+
 * `/Beatify/api/v1/artists` accesses the collection of all artists.
 * `/Beatify/api/v1/tracks/<int:id>` accesses a specific track, automatically converting the extracted ID into an integer for the API to process (e.g., `/tracks/1`).
 
 ✏️ **Uniform Interface**: Our API consistently uses standard HTTP methods and JSON for all resources:
+
 * **GET**: Retrieves resources. Example: `GET /Beatify/api/v1/albums` returns a list of albums.
 * **POST**: Creates new resources. Example: `POST /Beatify/api/v1/artists` with `{"name": "Eminem"}` creates an artist.
 * **PUT**: Updates existing resources. Example: `PUT /Beatify/api/v1/playlists/1` with new data updates the playlist or adds a track to it.
@@ -177,10 +179,10 @@ Explain briefly how your API meets REST principles. Focus specially in presentin
 
 All resource operations follow predictable patterns across the API.
 
-✏️ **Statelessness**: The API is stateless; it doesn't store client session data between requests. Each request contains all information needed to process it independently.
-* For example, updating a playlist via `PUT` requires both the playlist ID in the URL (`/Beatify/api/v1/playlists/1`) and the required data in the request body (`"track_id": 5`). The server relies solely on this provided payload without remembering previous interactions.
+✏️ **Statelessness**: The API is stateless; it doesn't store client session data between requests. Each request contains all information needed to process it independently. For example, updating a playlist via `PUT` requires both the playlist ID in the URL (`/Beatify/api/v1/playlists/1`) and the required data in the request body (`"track_id": 5`). The server relies solely on this provided payload without remembering previous interactions.
 
 ✏️ **Connectedness**: The API provides relationships and links to help navigate resources:
+
 * The root endpoint (`GET /`) provides a discoverable index with direct links to all top-level collections (Artists, Albums, Tracks, etc.).
 * Related resources are interconnected. For example, retrieving a playlist (`GET /Beatify/api/v1/playlists/1`) returns its metadata along with the details of its associated tracks and owners, easily allowing the client to construct subsequent requests.
 
