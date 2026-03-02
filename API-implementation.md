@@ -300,9 +300,7 @@ Refactoring project structure into multiple files
 
 Explaining error messages and debugging issues
 
-All code was reviewed and modified by Heikki to ensure understanding and correctness.
-
--Prompts used were mainly conceptual questions about:
+Prompts used were mainly questions about:
 
 -Flask project structure
 
