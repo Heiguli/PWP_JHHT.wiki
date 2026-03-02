@@ -280,7 +280,7 @@ Hidayat use of Ai
 |:------: |:----------:|:----------------:|
 |Playlist, Tests, ReadMe| Hidayat | approx 5 hours| 
 |User Resource, Tests, Wiki| Jalal | approx 4 hours|  
-|||| 
-|||| 
+|Implemented album resource| Teemu | 3 hours| 
+|Added docstrings to resources and improved pylint score| Teemu | 3 hours | 
 
 
