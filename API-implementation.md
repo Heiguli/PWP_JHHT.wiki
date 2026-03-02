@@ -288,6 +288,30 @@ Teemu use of AI:
 Jalal use of AI:
 - While writing parts of Wiki, asked for reference on how to format the doc, for example I asked "<Content of the wiki section sample>, how can I format our content based on the API" and based on the example provided, I have rewritten the sections in the WIKI.
 
+Heikki's use of AI:
+
+ChatGPT was used, which is free, and it fits the allowed AI usage of the course. AI was used for: 
+
+Clarifying API related questions like questions related to Flask-RESTful architecture
+
+Understanding REST principles (uniform interface, statelessness, addressability)
+
+Refactoring project structure into multiple files
+
+Explaining error messages and debugging issues
+
+All code was reviewed and modified by Heikki to ensure understanding and correctness.
+
+-Prompts used were mainly conceptual questions about:
+
+-Flask project structure
+
+-Resource class design
+
+-REST best practices
+
+-SQLAlchemy relationships
+
 ```
 
 ---
