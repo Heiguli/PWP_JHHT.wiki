@@ -277,6 +277,9 @@ Teemu use of AI:
 {"message": f"Album {name} created successfully"}, 201
 , how would you describe the return type in a docstring?
 
+Jalal use of AI:
+- While writing parts of Wiki, asked for reference on how to format the doc, for example I asked "<Content of the wiki section sample>, how can I format our content based on the API" and based on the example provided, I have rewritten the sections in the WIKI.
+
 ```
 
 ---
