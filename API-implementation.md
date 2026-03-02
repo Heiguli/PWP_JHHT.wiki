@@ -141,7 +141,13 @@ In this section it is your responsibility that your API handles requests correct
 </details>
 
 ---
-:pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
+:pencil2: ### Testing Insights & Issues Encountered
+We wrote comprehensive test cases for each API endpoint and identified key improvements in validation, error handling, and hierarchical resource setup.
+
+* **Strict Data Constraints:** Enforced required fields and correct data types to prevent invalid inputs (e.g., string instead of integer for `artist_id`).
+* **Error Response Refinement:** Standardized proper HTTP status codes like 415, 404, and 400 instead of allowing generic server crashes.
+* **Hierarchical Resource Setup:** Ensured dependent resources (Artist → Album → Track) are created first before testing related endpoints.
+
 
 ---
 
