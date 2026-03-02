@@ -279,7 +279,7 @@ Hidayat use of Ai
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Playlist, Tests, ReadMe| Hidayat | approx 5 hours| 
-|||| 
+|User Resource, Tests, Wiki| Jalal | approx 4 hours|  
 |||| 
 |||| 
 
