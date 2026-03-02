@@ -141,7 +141,7 @@ In this section it is your responsibility that your API handles requests correct
 </details>
 
 ---
-:pencil2: ### Testing Insights & Issues Encountered
+:pencil2:
 We wrote comprehensive test cases for each API endpoint and identified key improvements in validation, error handling, and hierarchical resource setup.
 
 * **Strict Data Constraints:** Enforced required fields and correct data types to prevent invalid inputs (e.g., string instead of integer for `artist_id`).
