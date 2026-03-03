@@ -322,5 +322,6 @@ Prompts used were mainly questions about:
 |Implemented album resource| Teemu | 3 hours| 
 |Added docstrings to resources and improved pylint score| Teemu | 3 hours |
 |Implemented track, artist resource|Heikki|2 hours|
+|Added docstrings, parts of readme's and general comments|Heikki|2 hours |
 
 
