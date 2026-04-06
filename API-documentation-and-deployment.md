@@ -34,6 +34,12 @@ You can get a maximum of 19 points after completing this section. More detailed 
 
 ---
 
+- Fixed CI test collection failure by adding missing Flask-RESTful dependency in requirements.txt and updated the workflow test command in python-app.yml to run coverage.
+- Fixed Docker runtime issues and aligned ports to 5000 across docker-compose.yml, entrypoint.sh, nginx.conf, supervisord.conf, and Dockerfile.
+- Made OpenAPI usable in browser by adding routes for YAML and Swagger UI in api.py, including /Beatify/api/v1/openapi.yaml and /Beatify/api/v1/docs.
+- Improved API response readability by pretty-formatting JSON in utils.py, and synced docs in README.md, DEPLOYMENT.md, README.md, and README.md
+- Update the folder structure of API.
+
 # RESTful API documentation
 
 ## API Documentation
@@ -154,6 +160,15 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 ---
 
 # Use of AI
+---
+
+**Hidayat: Using claude** what is the structure of web api? <br>
+what are the necessary files for a web api? <br>
+Give me a template to render OpenAPI swagger style docs for fast api. <br>
+Got help in github action configuration fix. <br>
+Help in docker files error
+
+---
 
 ---
 
@@ -164,7 +179,7 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+| - fix doc .md files, fix the folder structure, add github action to run test coverage, added docker configuration, added route for openapi file to view it as a swagger doc |Hidayat Ur Rehman | Approx 5 hours | 
 |||| 
 |||| 
 |||| 
