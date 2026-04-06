@@ -177,6 +177,8 @@ Give me a template to render OpenAPI swagger style docs for fast api. <br>
 Got help in github action configuration fix. <br>
 Help in docker files error
 
+**Heikki: Using claude** Used claude ai to help deployment via oracle claude, and to understand docker, Nginx, gunicorn and supervisor better. Help in wiki writing.  
+
 ---
 
 ---
