@@ -121,14 +121,16 @@ List all components you are using and a description of the role and functionalit
 
 ---
 
-:pencil2: *Tools used in deployment of Beatify are the following:
+:pencil2: 
+
+Tools used in deployment of Beatify are the following:
 Oracle Cloud: We used Oracle cloud for a Virtual Machine. Oracle cloud runs our Virtual machine, which runs our containerized API in some Oracle Clouds server. Image used was Ubuntu 22.04. Oracle Cloud was chosen because it offers a permanent free tier with no time limit. Alternatives: CSC cPouta, AWS EC2, Google Cloud, DigitalOcean.
 Docker: We used docker for making containers of our API project. Docker packages the app and all its dependencies into isolated containers, ensuring the app runs the same way regardless of the host environment. We have two containers: beatify-nginx and beatify-app. Alternatives: Podman, LXC.
 Docker Compose: We used docker compose to manage multiple dockers working together. Alternatives: Kubernetes, Docker Swarm. 
 Nginx: We used Nginx as the web server for incoming traffic and requests on port 5000, serves static files directly from disk, and forwards API requests to Gunicorn via an internal Docker network. Alternatives: Apache.
 Supervisor: We used supervisor as a process control system. It monitors Gunicorn inside the beatify-app container and automatically restarts it if it crashed. Alternatives: Apache
 Gunicorn: We used gunicorn to be able to use different "flask-workers" at the same time in case of increased traffic to our website. It makes concurrent request working possible. Alternatives: uWSGI, Waitress.
-*
+
 
 ---
 
