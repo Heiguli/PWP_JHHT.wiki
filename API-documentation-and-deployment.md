@@ -177,7 +177,7 @@ Give me a template to render OpenAPI swagger style docs for fast api. <br>
 Got help in github action configuration fix. <br>
 Help in docker files error
 
-**Heikki: Using claude** Used claude ai to help deployment via oracle claude, and to understand docker, Nginx, gunicorn and supervisor better. Help in wiki writing.  
+**Heikki: Using claude** Used claude ai to help deployment via oracle cloud, and to understand docker, Nginx, gunicorn and supervisor better. Help in wiki writing.  
 
 ---
 
@@ -192,5 +192,5 @@ Help in docker files error
 |:------: |:----------:|:----------------:|
 | - fix doc .md files, fix the folder structure, add github action to run test coverage, added docker configuration, added route for openapi file to view it as a swagger doc |Hidayat Ur Rehman | Approx 5 hours | 
 |Added openapi.yaml |Jalal Ghaffar | 30 minutes | 
-|||| 
+|Deployment via oracle cloud and wiki|Heikki|6 hours| 
 |||| 
