@@ -102,7 +102,7 @@ You must provide an architecture diagram of the system ready for production depl
 ---
 
 :pencil2: *Add your diagram here*
-
+![](https://github.com/Heiguli/PWP_JHHT/blob/main/Upload/DL1.%20API%20description/diagram of deployment architecture.jpg)
 ---
 
 ### Tools description
