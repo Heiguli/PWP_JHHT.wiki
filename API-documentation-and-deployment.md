@@ -193,4 +193,4 @@ Help in docker files error
 | - fix doc .md files, fix the folder structure, add github action to run test coverage, added docker configuration, added route for openapi file to view it as a swagger doc |Hidayat Ur Rehman | Approx 5 hours | 
 |Added openapi.yaml |Jalal Ghaffar | 30 minutes | 
 |Deployment via oracle cloud and wiki|Heikki|6 hours| 
-|||| 
+|Updated old code to conform with python style guide|Teemu|30 minutes| 
