@@ -61,6 +61,30 @@ You must provide a description of the application. You must clarify which are th
 ---
 :pencil2: *Write here your application description*
 
+The client application is implemented based on Streamlit front end for the Beatify REST API. The goal of the client is to provide an easy way to browse, create, update, and delete music resources and see analytics coming from the auxiliary service.
+
+Why this application:
+
+- A central system to manage all resource actions for example Artists, Albums, Tracks, Users, Playlists updating,deleting and adding in one UI.
+- it shows a dashboard visualization and charts for quick monitoring of music data.
+- It exposes recommendation and analytics features without overloading the core API.
+
+Functionality provided by the RESTful API and used by the client:
+
+- Collection operations via core API:
+	- `GET /artists`, `POST /artists`
+	- `GET /albums`, `POST /albums`
+	- `GET /tracks`, `POST /tracks`
+	- `GET /users`, `POST /users`
+	- `GET /playlists`, `POST /playlists`
+- Item operations via core API:
+	- `GET /{resource}/{id}`, `PUT /{resource}/{id}`, `DELETE /{resource}/{id}`
+- Auxiliary endpoints consumed by the client:
+	- `GET /` (service health/metadata)
+	- `GET /analytics/summary`
+	- `GET /analytics/top-artists`
+	- `GET /recommendations/user/{user_id}`
+
 ---
 
 ### Functional requirements
