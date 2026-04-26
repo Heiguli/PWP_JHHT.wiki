@@ -451,7 +451,7 @@ AI used by Jalal:
 |:------: |:----------:|:----------------:|
 |Client UI, Aux Service|Hidayat Ur Rehman|6 h|
 |Client UI|Jalal Ghaffar|3 h|
-|Overall Docs, Fixing Read Me files|Jalal Ghaffar|2 h|
+|Overall Docs, Fixing Read Me files, Wiki|Jalal Ghaffar|3 h|
 |||| 
 |||| 
 |||| 
