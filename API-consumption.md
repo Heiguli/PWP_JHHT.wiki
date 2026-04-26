@@ -450,7 +450,7 @@ AI used by Jalal:
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Client UI, Aux Service|Hidayat Ur Rehman|6 h|
-|Client UI|Jalal Ghaffar|3 h|
+|Client UI Planning and Basic Implementation|Jalal Ghaffar|3 h|
 |Overall Docs, Fixing Read Me files, Wiki|Jalal Ghaffar|3 h|
 |||| 
 |||| 
