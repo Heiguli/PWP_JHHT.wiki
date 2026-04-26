@@ -438,13 +438,20 @@ AI used By Hidayat:
 - Fix integration issues between client, auxiliary service, and core API.
 - In some short fixing of MD files help is taken
 
+AI used by Jalal:
+- Get help in fixing the structure of the docs.
+- Get help in basic planning of the client UI.
+- Example prompts: "Help me adjust the layout and content of the MD file (file attached)". "Based on the resources of our API, suggest a client UI design that we can build, and also suggest a few tabs, etc., it should have." The conversation was then built on top of it for the planning to figure out the final UX flow of the client UI
+
+
 ---
 
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Client UI, Aux Service|Hidayat Ur Rehman|6 h|
-|||| 
+|Client UI|Jalal Ghaffar|3 h|
+|Overall Docs, Fixing Read Me files|Jalal Ghaffar|2 h|
 |||| 
 |||| 
 |||| 
