@@ -106,6 +106,55 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 :pencil2: *Draw your diagram here including a discussion of use cases*
 
+```mermaid
+sequenceDiagram
+	actor U as User
+	participant C as PWP_JHHT Client
+	participant B as Beatify API
+	participant A as Auxiliary Service
+
+	U->>C: Configure API base URLs
+
+	U->>C: Open Main dashboard
+	C->>A: GET /analytics/summary
+	A-->>C: Summary metrics
+	C->>A: GET /analytics/top-artists
+	A-->>C: Top artists
+
+	U->>C: Open core resource page
+	C->>B: GET /{resource}
+	B-->>C: Resource list
+
+	U->>C: Create resource
+	C->>B: POST /{resource}
+	B-->>C: Created message
+
+	U->>C: Update resource
+	C->>B: PUT /{resource}/{id}
+	B-->>C: Updated message
+
+	U->>C: Delete resource
+	C->>B: DELETE /{resource}/{id}
+	B-->>C: Deleted message
+
+	U->>C: Request recommendations
+	C->>A: GET /recommendations/user/{id}
+	A-->>C: Recommendation list
+```
+
+Use case to API resource mapping:
+
+| Use case | API resource(s) |
+|---|---|
+| List artists/albums/tracks/users/playlists | `GET /artists`, `GET /albums`, `GET /tracks`, `GET /users`, `GET /playlists` |
+| View a single entity | `GET /{resource}/{id}` |
+| Create an entity | `POST /{resource}` |
+| Update an entity | `PUT /{resource}/{id}` |
+| Delete an entity | `DELETE /{resource}/{id}` |
+| Show dashboard summary | `GET /analytics/summary` |
+| Show top artists chart | `GET /analytics/top-artists` |
+| Show recommendations for user | `GET /recommendations/user/{id}` |
+
 ---
 
 
@@ -127,6 +176,36 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 :pencil2: *Add your diagrams here*
 
+```mermaid
+flowchart TB
+	A["Sidebar<br/>API/AUX URL <br/>Nav Buttons"] 
+	--> B[Main Dashboard]
+	A --> C[Core Service]
+	A --> D[Aux Service]
+
+	B --> B1[Overview]
+	B --> B2[Data Composition]
+	B --> B3[Top artists ]
+	B --> B4[Track insight]
+
+	C --> C1[Artists page]
+	C --> C2[Albums page]
+	C --> C3[Tracks page]
+	C --> C4[Users page]
+	C --> C5[Playlists page]
+
+	C1 --> C1F[CRUD + Data View]
+	C2 --> C2F[CRUD + Data View]
+	C3 --> C3F[CRUD + Data View]
+	C4 --> C4F[CRUD + Data View]
+	C5 --> C5F[CRUD + Data View]
+
+	D --> D1[Overview]
+	D --> D2[Analytics summary]
+	D --> D3[Top artists]
+	D --> D4[Recommendations]
+```
+
 ---
 
 ### Screen workflow
@@ -146,6 +225,11 @@ Draw the screen workflow of your client (show the possible screens that you can 
 ---
 
 :pencil2: *Add your diagrams here*
+
+- Primary navigation is located sidebar through service tabs (Main/Core/Aux).
+- Main is read only in which different metrics are there.
+- Core contains CRUD flows of operations.
+- Aux contains analysis and recommendation endpoints.
 
 ## Client implementation
 
@@ -180,6 +264,29 @@ Draw the screen workflow of your client (show the possible screens that you can 
 
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
 
+Implemented client location:
+
+- `API_Client_Auxiliary_service/PWP_JHHT_CLIENT`
+
+Main implementation details:
+
+- `app.py`: Streamlit UI, screen navigation, dashboard visualizations, CRUD forms.
+- `api_client.py`: request wrapper class for core API and auxiliary service.
+- `requirements.txt`: external dependencies (`streamlit`, `requests`, `pandas`, `altair`).
+- `README.md`: setup, run, and lint instructions for the client.
+
+- The client error handling for example HTTP errors, request exceptions.
+- The core resource pages support all required CRUD actions.
+- The dashboard and auxiliary tabs demonstrate API consumption beyond plain CRUD.
+
+Screenshots:
+
+![alt text](./uploads/dashboard.png)
+
+![alt text](./uploads/Artists.png)
+
+![alt text](./uploads/Artists.png)
+
 ---
 
 
@@ -204,6 +311,27 @@ You must provide a description of the service. You must clarify which are the go
 
 :pencil2: *Write your description here*
 
+The auxiliary service is a Flask service which helps the main API so that client does not need to implement heavy tasks.
+
+waht it do:
+
+- it summarized analytics from multiple core resources.
+- Compute artist ranking based on derived track counts.
+- Produce recommendations to users using playlist.
+
+How it works:
+
+- it reads data from Beatify core API endpoints that is `artists`, `albums`, `tracks`, `users`, `playlists`.
+- it provides a very simple endpoints which is consumed directly by the Streamlit client application.
+- Acts as a separate analytical layer while keeping the core API focused on CRUD.
+
+Service endpoints:
+
+- `GET /`
+- `GET /analytics/summary`
+- `GET /analytics/top-artists`
+- `GET /recommendations/user/{user_id}`
+
 ---
 
 ### Functional requirements
@@ -223,6 +351,22 @@ Provide a diagram that shows how the service communicates with other parts in th
 ---
 
 :pencil2: *Put your diagram here*
+
+```mermaid
+sequenceDiagram
+	actor U as User
+	participant C as Streamlit Client
+	participant A as Auxiliary Service
+	participant B as Beatify API
+
+	U->>C: Request summary / top artists / recommendations
+	C->>A: GET /analytics/... or /recommendations/user/{id}
+	A->>B: Fetch artists/albums/tracks/users/playlists
+	B-->>A: JSON payloads
+	A->>A: Aggregate, rank, and compute output
+	A-->>C: Derived JSON response
+	C-->>U: Tables and charts
+```
 
 ---
 ## Auxiliary service implementation
@@ -258,6 +402,22 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 :pencil2: *Do not need to write anything here. Implement your service*
 
+Implemented auxiliary service location:
+
+- `API_Client_Auxiliary_service/auxiliary_service`
+
+Main implementation details:
+
+- `service.py`: Flask routes and analytics/recommendation logic.
+- `requirements.txt`: dependencies for runtime and linting.
+- `README.md`: usage and endpoint descriptions.
+
+Behavior and quality notes:
+
+- Returns proper HTTP status codes if core API is unenviable.
+- Uses cross resource relationships for ranking and recommendations.
+- Current design can be used by both by UI and direct HTTP requests for exmaple curl, Postman.
+
 ---
 
 
@@ -267,12 +427,23 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
+AI used By Hidayat:
+
+- Claude and Copilot(GPT 5.3)
+
+- Give endpoints to Ai and asked what auxiliary service we can implement here, it suggest some in which I took 3.
+- Assisted in refactoring auxiliary service structure.
+- Help in improving Streamlit UI made by Heikki.
+- Got help in Mermaid diagrams.
+- Fix integration issues between client, auxiliary service, and core API.
+- In some short fixing of MD files help is taken
+
 ---
 
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Client UI, Aux Service|Hidayat Ur Rehman|6 h|
 |||| 
 |||| 
 |||| 
