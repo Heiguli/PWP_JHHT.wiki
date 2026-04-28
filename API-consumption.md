@@ -452,6 +452,6 @@ AI used by Jalal:
 |Client UI, Aux Service|Hidayat Ur Rehman|6 h|
 |Client UI Planning and Basic Implementation|Jalal Ghaffar|3 h|
 |Overall Docs, Fixing Read Me files, Wiki|Jalal Ghaffar|3 h|
-|||| 
+|Coding client, creating new sub repo|Heikki Tolonen|6ish hours| 
 |||| 
 |||| 
