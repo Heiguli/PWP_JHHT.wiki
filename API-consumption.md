@@ -445,7 +445,7 @@ AI used by Jalal:
 
 AI used by Heikki:
 
-Got help from claude to understand the topic better and to help with coding in some parts.
+Got help from claude to understand the topic better and to help with some parts of the client coding.
 
 
 ---
