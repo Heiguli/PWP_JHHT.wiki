@@ -47,7 +47,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 
 
-:pencil2: *Write the name of the student that wrote this section*
+:pencil2: *Jalal Ghaffar*
 
 ---
 ## Future Work
@@ -67,7 +67,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+:pencil2: *For the client application, I would improve Beatify by making an end-user facing mobile application. Since Beatify is similar to Spotify, a mobile app would make more sense because users could search songs, view artists and albums, create playlists, and manage their music library from their phone. This would make the client application more useful for real users instead of only being a basic interface for testing the API. For the RESTful API, I would improve it by adding user roles and giving access based on those roles. For example, a normal user should be able to create playlists, like tracks, and view albums, while an admin should be able to manage artists, albums, and tracks. This is important because it makes the system more secure and organized, especially if the mobile application is used by different types of users.
 
 ---
 
