@@ -67,7 +67,9 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *For the client application, I would improve Beatify by making an end-user facing mobile application. Since Beatify is similar to Spotify, a mobile app would make more sense because users could search songs, view artists and albums, create playlists, and manage their music library from their phone. This would make the client application more useful for real users instead of only being a basic interface for testing the API. For the RESTful API, I would improve it by adding user roles and giving access based on those roles. For example, a normal user should be able to create playlists, like tracks, and view albums, while an admin should be able to manage artists, albums, and tracks. This is important because it makes the system more secure and organized, especially if the mobile application is used by different types of users.*
+:pencil2: *For the client application I would improve Beatify by making an end user facing mobile application. Since Beatify is similar to Spotify, a mobile app would make more sense because users could search songs, view artists and albums, create playlists, and manage their music library from their phone. This would make the client application more useful for real users instead of only being a basic interface for testing the API.*
+
+*For the RESTful API I would improve it by adding user roles and giving access based on those roles. For example a normal user should be able to create playlists, like tracks and view albums while an admin should be able to manage artists, albums and tracks. This is important because it makes the system more secure and organized especially if the mobile application is used by different types of users.*
 
 ---
 
@@ -87,11 +89,11 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *If I started the project again after this course, I would spend more time on proper planning before starting the implementation. I would first take the project to the drawing board and clearly define each resource, such as users, artists, albums, tracks, and playlists. For each resource, I would plan the required endpoints, relationships, request and response structure, and possible validation rules before writing the code.*
+:pencil2: *If I started the project again after this course, I would spend more time on proper planning before starting the implementation. I would first take the project to the drawing board and clearly define each resource such as users, artists, albums, tracks and playlists. For each resource I would plan the required endpoints, relationships, request and response structure and possible validation rules before writing the code.*
 
-*I would also plan the client application together with the API instead of treating it as something separate. This would help me understand what data the client needs and how the API should support those user flows. For example, if the client needs playlist creation, search, or user-specific music libraries, then the API design should already support those features properly.*
+*I would also plan the client application together with the API instead of treating it as something separate. This would help me understand what data the client needs and how the API should support those user flows. For example if the client needs playlist creation, search or user specific music libraries then the API design should already support those features properly.*
 
-*Another thing I would do differently is plan user roles and documentation earlier in the project. These features are easier to add when the structure is planned from the start, rather than adding them later. Overall, I would focus more on design and planning first, because it would make the development process smoother, reduce rework, and make Beatify closer to a real-world music API.*
+*Another thing I would do differently is plan user roles and documentation earlier in the project. These features are easier to add when the structure is planned from the start rather than adding them later. Overall I would focus more on design and planning first because it would make the development process smoother, reduce rework and make Beatify closer to a real world music API.*
 
 ---
 
