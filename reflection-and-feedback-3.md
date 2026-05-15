@@ -47,7 +47,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 
 
-:pencil2: *Write the name of the student that wrote this section*
+:pencil2: Heikki Tolonen, student id: Y58150609
 
 ---
 ## Future Work
@@ -67,7 +67,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+:pencil2: In my opinion we left out quite a few things out due to the time restrictions we had on the deadlines. We could have implemented, and if we would actually start developing this professionally, we should implement the caching and authentication of the Beatify system. Also the client is done by a premade library which makes the client look visually bland and similar to others using the same library. We would implement the client ourselves and customize it to our liking. We could probably take some UI ideas from big names such as spotify and YT music and implement our client with some similarities to such big music companies. And of course if we would go further, we would actually implement the audio part of the API service, so we would need to implement a way to save audio files (wav/mp3, probably wav to safe memory) and then play that audio file with good enough quality to the user. This would be the next, biggest step and improvement to the API we have been making. 
 
 ---
 
@@ -87,7 +87,8 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+:pencil2: One thing we did wrong, was making the ID of the resources the thing with what we search and query that resource with. IF I remember correctly, it gave some possible security issues and it was not how API searching is actually done professionally. We should have implemented a seperate attribute, UUID, in each resource database. This could have been better used for querying search results when we would have searched for specific API resources. Also the client was done via premaid library, streamlit, which was quite bland and fast way to do the client. If we had more time, we would have done the client ourselves and customized it to our liking. 
+ 
 
 ---
 
@@ -108,7 +109,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: Making the databases was the easiest part of the project in my opinion. It was small, compact and quite copy paste because each resource had similar code. It was also taught quite well in the lovelace material which made it easier. The hardest part was probably the deployment of the API due to doing it via a third party service, oracle cloud. A lot of issues and troubleshooting to finally get it to work, since I did not know a lot about deployments, servers, etc.. I needed to learn a lot of basic deployment stuff it while doing it. And it was of course not taught in lovelace, how to deploy via oracle cloud, which made the deployment more difficult. 
 
 ---
 
@@ -119,7 +120,6 @@ Comment where you encountered the main difficulties while doing your project wor
 </summary>
 
 <bloquote>
-Make sincere comments about the course. How this course could be improved? What should be changed? What should not be changed?
 
 
 </bloquote>
@@ -128,7 +128,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: Personally, I was not the biggest fan of how deployment sections resources were accessed and how they were used. I get that they are resources and they should not be missused, but in the case of students learning how to use such resources and deploy API's via them, it can make students steer away from using said resources in the fear of accidentally missusing them and getting sanctions from the university. Other than that, the course was brilliantly done and each lovelace section was good at explaing what is the idea of each section and what the student should be learning from each section. 
 
 ---
 
