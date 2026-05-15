@@ -87,7 +87,9 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: One thing we did wrong, was making the ID of the resources the thing with what we search and query that resource with. IF I remember correctly, it gave some possible security issues and it was not how API searching is actually done professionally. We should have implemented a seperate attribute, UUID, in each resource database. This could have been better used for querying search results when we would have searched for specific API resources. Also the client was done via premaid library, streamlit, which was quite bland and fast way to do the client. If we had more time, we would have done the client ourselves and customized it to our liking. 
+:pencil2: One thing we did wrong, was making the ID of the resources the thing with what we search and query that resource with. IF I remember correctly, it gave some possible security issues and it was not how API searching is actually done professionally. We should have implemented a seperate attribute, UUID, in each resource database. This could have been better used for querying search results in the API. We did not implement UUID attribute to each resource, since we noticed the issue around halfway throught the project, and adding a new UUID resource would have made A LOT of new work since tests and other things would have needed to be refined and changed. And all of these could have added new bugs and problems which would have of course needed to be fixed. 
+
+Another thing we could have done better, was the client. It was done via premaid library, streamlit, which was quite bland and boring way to do the client, even though it was fast. If we had more time, we would have done the client ourselves and customized it to our liking. 
  
 
 ---
