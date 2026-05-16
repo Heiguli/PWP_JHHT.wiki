@@ -116,7 +116,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 :pencil2: *Write here your text*
 
-Easiest parts of the project were implementing the database, the resources, and the documentation. As the project progressed and the code base grew, things started to get more complicated, but thanks to good project structure and organization it was manageable. At first, it was challenging to understand the interactions between the API and the API client and the auxiliary service. The exercises in Lovelace provided great help for the project.
+Easiest parts of the project were implementing the database, the resources, and the documentation. As the project progressed and the code base grew, things started to get more complicated, but thanks to good project structure and organization it was manageable. At first, it was challenging to understand the interactions between the API, the API client, and the auxiliary service. The exercises in Lovelace provided great help for the project.
 
 ---
 
