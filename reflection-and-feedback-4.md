@@ -49,6 +49,8 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 :pencil2: *Write the name of the student that wrote this section*
 
+Teemu Kettukangas Y57978396
+
 ---
 ## Future Work
 <details>
@@ -69,6 +71,8 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 :pencil2: *Write here your text*
 
+The API could be improved by adding features such as caching and authentication. Authentication could be used in a way that only artists would be able to add albums to the platform. This would prevent misuse (e.g. spam) of the API. Caching could reduce the API's response times for frequently requested resources. This would be especially relevant if the number of users increased significantly.
+
 ---
 
 ## Lessons learnt
@@ -88,6 +92,8 @@ Discuss in this section the things that you would have done differently if you s
 
 
 :pencil2: *Write here your text*
+
+If I started the project again, I would spend more time on the exercises before working on the project, because they help to understand the topic better and save time overall. I would also take more initiative in the group and not hesitate to ask questions. At times we did not have a clear agreement on who does what, and due to my own lack of initiative, I did not always contribute as much as I would have liked.
 
 ---
 
@@ -110,6 +116,8 @@ Comment where you encountered the main difficulties while doing your project wor
 
 :pencil2: *Write here your text*
 
+Easiest parts of the project were implementing the database, the resources, and the documentation. As the project progressed and the code base grew, things started to get more complicated, but thanks to good project structure and organization it was manageable. At first, it was challenging to understand the interactions between the API and the API client and the auxiliary service. The exercises in Lovelace provided great help for the project.
+
 ---
 
 ## Comments about the course
@@ -129,6 +137,10 @@ Make sincere comments about the course. How this course could be improved? What 
 ---
 
 :pencil2: *Write here your text*
+
+I found the Lovelace materials very thorough and useful. The course started out simple enough and it got more challenging as it progressed. Overall, the exercises combined with the group project provided great fundamentals for working with web APIs.
+
+I am not used to using Discord for courses, so I missed some course announcements and messages. Personally, I would prefer course communication to be through Moodle or e-mail, but I understand Discord has its benefits.
 
 ---
 
